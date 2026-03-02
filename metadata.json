@@ -1,0 +1,7 @@
+{
+  "name": "Animalia ID",
+  "description": "An AI-powered animal identification and encyclopedia app. Upload photos to identify species and learn about their habits, conservation status, and more.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
